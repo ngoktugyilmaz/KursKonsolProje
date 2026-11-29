@@ -70,6 +70,7 @@ def oyunMenu():
     print("║   1-Adam asmaca                ║")
     print("║   2-Taş-kağıt-makas            ║")
     print("║   3-Çıkış                      ║")
+    print("║   4-Ana Menu                   ║")
     print("║   Seçimiz nedir?               ║")
     print("╚════════════════════════════════╝")
     secim = input()
@@ -81,3 +82,7 @@ def oyunMenu():
         tas_kagit_makas()
     if secim == "3":
         sys.exit()
+
+    if secim == "4":
+        return
+      

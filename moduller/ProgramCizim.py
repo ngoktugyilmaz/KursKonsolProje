@@ -144,6 +144,25 @@ def AtaturkCizimi():
 
     turtle.done()
 
+def DesenCizimi():
+    t = turtle.Turtle()
+    screen = turtle.Screen()
+
+    screen.bgcolor("black")
+    t.speed(0)
+    t.pensize(1)
+
+    colours = ["red", "purple", "blue", "green", "orange", "yellow"]
+
+    for x in range(360):
+        t.pencolor(colours[x % 6])
+        t.width(x / 100 + 1)
+        t.forward(x)
+        t.left(59)
+
+    turtle.done()
+    input()
+
 
 def PikachuCizimi():
     turtle.speed(0)
@@ -254,6 +273,7 @@ def CizimMenu():
     print("║   5-Daire                      ║")
     print("║   6-Atatürk                    ║")
     print("║   7-Çıkış                      ║")
+    print("║   8-Ana Menu                   ║")
     print("║   Seçimiz nedir?               ║")
     print("╚════════════════════════════════╝")
     secim = input()
@@ -262,30 +282,38 @@ def CizimMenu():
         print("Kare seçtin")
         KareCizimi()
         input()
-
+        CizimMenu()
     if secim == "2" :
         print("Desen seçtin") 
+        DesenCizimi()
+        input()
+        CizimMenu()
 
     if secim == "3" :
         print("Pikachu seçtin")     
         PikachuCizimi()
         input()
-
+        CizimMenu()
 
     if secim == "4" :
         print("Üçgen seçtin")
         UcgenCizimi()
         input()
-
+        CizimMenu()
+  
     if secim == "5" :
         print("Daire seçtin")
         DaireCizimi()
         input()
-
+        CizimMenu()
+        
     if secim == "6" :
         print("Atatürk seçtin")
         AtaturkCizimi()
         input()
-    if secim == "7":
-        sys.exit()    
 
+    if secim == "7":
+        sys.exit()   
+
+    if secim == "8":
+        return
