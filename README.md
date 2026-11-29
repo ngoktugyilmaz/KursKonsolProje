@@ -1,4 +1,4 @@
-## Ana Menü Seçenekleri
+## Ana Menü Ve Seçenekler
 
 ![Ana Menü](./images/AnaMenuFoto.png)
 
