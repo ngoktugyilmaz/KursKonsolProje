@@ -1,4 +1,4 @@
-import ProgramOyunlar,ProgramCizim,ProgramHesapMakinesi,NotOrtalamasıH,BoyKiloE,sys
+import moduller.ProgramOyunlar as ProgramOyunlar,moduller.ProgramCizim as ProgramCizim,moduller.ProgramHesapMakinesi as ProgramHesapMakinesi,moduller.NotOrtalamasıH as NotOrtalamasıH,moduller.BoyKiloE as BoyKiloE,sys
 def anamenu():
     print("╔════════════════════════════════╗")
     print("║             ANA MENU           ║")
