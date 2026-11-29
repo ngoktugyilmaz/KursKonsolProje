@@ -2,7 +2,7 @@
 
 ### 1. Boy Kilo Endeksi
 Kullanıcının girdiği boy ve kilo bilgilerine göre vücut kitle indeksini hesaplayıp durumunu ekrana yazdıran bölüm.
-!(./images/BoyKiloEMenuFoto.png)
+!(./images/BoyKiloEMenuFoto.PNG)
 
 ### 2. Not Ortalaması
 Girilen ders veya sınav notlarına göre ortalama puanı hesaplayan ve başarı durumunu gösteren modül.
