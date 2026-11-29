@@ -1,4 +1,4 @@
-import ProgramOyunlar,ProgramCizim,ProgramHesapMakinesi
+import ProgramOyunlar,ProgramCizim,ProgramHesapMakinesi,NotOrtalamasıH,BoyKiloE,sys
 def anamenu():
     print("╔════════════════════════════════╗")
     print("║             ANA MENU           ║")
@@ -6,7 +6,9 @@ def anamenu():
     print("║   1-Oyunlar                    ║")
     print("║   2-Çizimler                   ║")
     print("║   3-Hesaplamalar               ║")
-    print("║   4-Çıkış                      ║")
+    print("║   4-Not Ortalaması             ║")
+    print("║   5-Boy Kilo Endeksi           ║")
+    print("║   6-Çıkış                      ║")
     print("║   Seçimiz nedir?               ║")
     print("╚════════════════════════════════╝")
     secim = input()
@@ -20,8 +22,15 @@ def anamenu():
         print("Hesaplamalar seçtin")
         ProgramHesapMakinesi.HesapMakinesiMenu()
     if secim == "4" :
-        exit()
-    anamenu()
+        print("Not Ortalamasını seçtin")
+        NotOrtalamasıH.NotOrtalamasıHProgram()
+
+    if secim == "5" :
+        print("Boy Yaş Kilo Endeksini seçtin")
+        BoyKiloE.BoyKiloH()   
+    
+    if secim == "6" :
+        sys.exit()
 
 anamenu()
 

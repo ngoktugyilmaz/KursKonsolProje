@@ -1,4 +1,4 @@
-import turtle
+import turtle,sys
 def KareCizimi():
     for a in range(4):
         turtle.forward(100)
@@ -286,4 +286,6 @@ def CizimMenu():
         print("Atatürk seçtin")
         AtaturkCizimi()
         input()
+    if secim == "7":
+        sys.exit()    
 
