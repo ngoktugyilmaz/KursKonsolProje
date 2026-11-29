@@ -1,19 +1,25 @@
-# Kurs Konsol Projesi
+## Ana Menü Seçenekleri
 
-Kurs kapsamında geliştirilmiş, terminal tabanlı bir Python konsol uygulaması. Ana menü yapısı, metin/çizim tabanlı konsol arayüzleri ve çeşitli mini oyun/uygulama bölümlerini bir araya getirir.
+### 1. Boy Kilo Endeksi
+Kullanıcının girdiği boy ve kilo bilgilerine göre vücut kitle indeksini hesaplayıp durumunu ekrana yazdıran bölüm.
+![Boy Kilo Endeksi ekran görüntüsü](gorseller/boy_kilo_endeksi.png)
 
-## İçerik ve Yapı
+### 2. Not Ortalaması
+Girilen ders veya sınav notlarına göre ortalama puanı hesaplayan ve başarı durumunu gösteren modül.
+![Not Ortalaması ekran görüntüsü](gorseller/not_ortalamasi.png)
 
-* **Ana Menü:** Kullanıcıyı karşılayan ve farklı bölümler arasında geçiş sağlayan konsol menüsü
-* **Çizimler ve Konsol Görünümleri:** Terminal ekranında kutu, çerçeve veya görsel düzen oluşturan metin tabanlı çizimler
-* **Oyun ve Uygulama Bölümleri:** Menü üzerinden erişilen etkileşimli konsol oyunları ve modülleri
+### 3. Basit Şekiller Çizme Programı
+Konsol ekranında karakterler kullanarak temel geometrik şekiller veya desenler oluşturan çizim bölümü.
+![Basit Şekiller ekran görüntüsü](gorseller/sekil_cizme.png)
 
-## Gereksinimler
+### 4. Hesap Makinesi
+Temel matematiksel işlemleri hızlıca yapmaya yarayan etkileşimli konsol hesap makinesi.
+![Hesap Makinesi ekran görüntüsü](gorseller/hesap_makinesi.png)
 
-* **Python 3.x** (Projedeki bölümlere göre ek paket gerektirmeyebilir veya standart kütüphanelerle çalışır.)
+### 5. Oyunlar
+Terminal üzerinden oynanabilen mini oyunlara erişim sağlayan eğlence menüsü.
+![Oyunlar menüsü ekran görüntüsü](gorseller/oyunlar.png)
 
-## Kurulum ve Çalıştırma
-
-1. Depoyu bilgisayarına klonla:
-   ```bash
-   git clone [https://github.com/ngoktugyilmaz/KursKonsolProje.git](https://github.com/ngoktugyilmaz/KursKonsolProje.git)
+### 6. Çıkış ve Diğer Seçenek
+Uygulamadan güvenli çıkış yapmayı veya menüdeki ek işlemi gerçekleştirmeyi sağlayan seçenek.
+![Menü görünümü ekran görüntüsü](gorseller/cikis_veya_secenek6.png)
