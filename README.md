@@ -1,16 +1,16 @@
-# Oyunlar Konsol Projesi
+# Kurs Konsol Projesi
 
-Kurs kapsamında geliştirilmiş, terminal üzerinden çalışan basit bir Python oyun menüsü uygulaması.
+Kurs kapsamında geliştirilmiş, terminal tabanlı bir Python konsol uygulaması. Ana menü yapısı, metin/çizim tabanlı konsol arayüzleri ve çeşitli mini oyun/uygulama bölümlerini bir araya getirir.
 
-## Özellikler
+## İçerik ve Yapı
 
-* **Konsol Menüsü:** 1–4 arası seçeneklerle oyun seçimi
-* **Adam Asmaca:** Rastgele seçilen kelimeyi 6 hak içinde harf tahmin ederek bulma oyunu
-* **Taş-Kağıt-Makas:** Bilgisayara karşı skor takipli oynanan klasik oyun (`çıkış` yazarak sonlandırılabilir)
+* **Ana Menü:** Kullanıcıyı karşılayan ve farklı bölümler arasında geçiş sağlayan konsol menüsü
+* **Çizimler ve Konsol Görünümleri:** Terminal ekranında kutu, çerçeve veya görsel düzen oluşturan metin tabanlı çizimler
+* **Oyun ve Uygulama Bölümleri:** Menü üzerinden erişilen etkileşimli konsol oyunları ve modülleri
 
 ## Gereksinimler
 
-* **Python 3.x** (Ek paket gerektirmez; yalnızca standart `random` modülü kullanılır.)
+* **Python 3.x** (Projedeki bölümlere göre ek paket gerektirmeyebilir veya standart kütüphanelerle çalışır.)
 
 ## Kurulum ve Çalıştırma
 
