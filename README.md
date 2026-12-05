@@ -1,3 +1,4 @@
+[Videoyu İzlemek İçin Tıklayın](https://youtu.be/Uba43gqBdPo)
 ## Ana Menü Ve Seçenekler
 
 ![Ana Menü](./images/AnaMenuFoto.png)
